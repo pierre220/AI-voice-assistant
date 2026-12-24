@@ -1,0 +1,6 @@
+.env
+node_modules/
+dist/
+__pycache__/
+chat_history.json
+jarvis_speech.mp3
